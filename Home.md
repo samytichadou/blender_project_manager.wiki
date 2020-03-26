@@ -1,1 +1,3 @@
-Welcome to the blender_project_manager wiki!
+# Manage small animation project from Blender
+
+## Wiki under construction
