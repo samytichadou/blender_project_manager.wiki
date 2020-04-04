@@ -1,3 +1,3 @@
-# Modify Project Settings
+# Project Settings
 
 ## Wiki under construction
