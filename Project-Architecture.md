@@ -1,3 +1,3 @@
-# BPM Project Architecture
+# Project Architecture
 
 ## Wiki under construction
