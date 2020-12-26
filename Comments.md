@@ -1,3 +1,3 @@
-# Shot Comments
+# Comments
 
 ## Wiki under construction
